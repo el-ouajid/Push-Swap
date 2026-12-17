@@ -12,4 +12,4 @@ cc push_swap.a -o push_swap
 ./push_swap 3 2 1
 ```
 
-For a version that builds the executable directly with Make, see [Push Swap](https://github.com/el-ouajid/push-swap).
+For `3 2 1`, the program prints `sa` followed by `rra`. These operations swap the first two values and move the last value to the front, leaving `1 2 3`.
