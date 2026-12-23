@@ -1,6 +1,6 @@
-# Pushy
+# Push Swap
 
-A 42 sorting exercise in C. It reads integers, sorts them using two stacks, and prints the stack operations needed to order the input.
+This C program sorts integers using two stacks. It prints the instructions needed to sort the input, one per line. The goal is to keep that sequence short.
 
 ## Build and run
 
@@ -12,4 +12,12 @@ cc push_swap.a -o push_swap
 ./push_swap 3 2 1
 ```
 
-For `3 2 1`, the program prints `sa` followed by `rra`. These operations swap the first two values and move the last value to the front, leaving `1 2 3`.
+## Trace the example
+
+Read the stack from left to right, with the top on the left.
+
+| Instruction | Stack A | Effect |
+| --- | --- | --- |
+| Input | `3 2 1` | Start with three integers. |
+| `sa` | `2 3 1` | Swap the top two. |
+| `rra` | `1 2 3` | Move the bottom value to the top. |
